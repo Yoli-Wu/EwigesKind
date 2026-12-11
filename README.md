@@ -1,5 +1,5 @@
 ## About  
-**EwigesKind** is a growing suite of **shallow machine learning for geochemical classification and analysis. The name, meaning **“Eternal Child”** in German, reflects an insatiable curiosity for the Earth—one that never ceases to question, explore, and uncover the unknown.  
+**EwigesKind** is a growing suite of shallow machine learning for geochemical classification and analysis.
 
 ---
 
